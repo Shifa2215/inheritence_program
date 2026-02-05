@@ -40,8 +40,6 @@ class Instagram:
     def add_comment(self, comment):
         self.comments.append(comment)
 
-
-# Object creation
 reel1 = Instagram(
     "dancing",
     "dancing with friends",
